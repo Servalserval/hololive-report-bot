@@ -1,0 +1,132 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>順天時報 hololive版 2026年12月02日</title><style>
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  --bg:#fbfbf9; --paper:#fff; --ink:#1a1a1a; --ink-2:#4a4a4a; --dim:#767676;
+  --rule:#e0ddd6; --rule-strong:#1a1a1a;
+  --accent:#b3261e; --accent-soft:#fdf3f2;
+  --lv1:#1f7a3d; --lv2:#b8860b; --lv3:#d2691e; --lv4:#b3261e;
+  --up:#b3261e; --down:#1f7a3d;
+  --serif:"Noto Serif TC","Songti TC","PingFang TC",Georgia,"Times New Roman",serif;
+  --sans:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans TC","PingFang TC",
+         "Microsoft JhengHei",Roboto,Helvetica,sans-serif;
+  --mono:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace;
+}
+@media (prefers-color-scheme:dark){:root{
+  --bg:#12120f; --paper:#1a1a17; --ink:#eceae4; --ink-2:#c4c1b8; --dim:#8f8c85;
+  --rule:#32312c; --rule-strong:#eceae4;
+  --accent:#e8564c; --accent-soft:#2a1815;
+  --lv1:#4ea96b; --lv2:#d4a72c; --lv3:#e8863f; --lv4:#e8564c;
+  --up:#e8564c; --down:#4ea96b;
+}}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);
+  font-size:16px;line-height:1.7;
+  padding:0 20px 60px;max-width:1080px;margin-inline:auto}
+a{color:inherit;text-decoration:none;border-bottom:1px solid var(--rule)}
+a:hover{border-bottom-color:var(--accent);color:var(--accent)}
+p{margin:0 0 .85em}
+
+/* ── 報頭 ───────────────────────────────────────── */
+.masthead{border-bottom:3px double var(--rule-strong);padding:28px 0 14px;margin-bottom:6px}
+.masthead h1{font-family:var(--serif);font-size:clamp(2rem,6vw,3.2rem);
+  font-weight:800;letter-spacing:.06em;margin:0;line-height:1.05}
+.masthead .kicker{font-family:var(--sans);font-size:.7rem;letter-spacing:.24em;
+  text-transform:uppercase;color:var(--accent);font-weight:700;margin-bottom:8px}
+.dateline{display:flex;flex-wrap:wrap;gap:6px 18px;align-items:baseline;
+  border-bottom:1px solid var(--rule);padding:8px 0 10px;margin-bottom:26px;
+  font-size:.76rem;letter-spacing:.06em;color:var(--dim);text-transform:uppercase}
+.dateline b{color:var(--ink);font-weight:700}
+
+/* ── 通欄標題 ───────────────────────────────────── */
+.section-head{font-family:var(--sans);font-size:.72rem;font-weight:800;
+  letter-spacing:.2em;text-transform:uppercase;color:var(--accent);
+  border-top:2px solid var(--rule-strong);padding-top:8px;margin:42px 0 18px;
+  display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.section-head .sub{font-weight:400;letter-spacing:.04em;color:var(--dim);
+  text-transform:none;font-size:.74rem}
+
+/* ── 頭條 ───────────────────────────────────────── */
+.lead{border-bottom:1px solid var(--rule);padding-bottom:26px;margin-bottom:26px}
+.lead h2{font-family:var(--serif);font-size:clamp(1.5rem,4.2vw,2.3rem);
+  line-height:1.22;font-weight:800;margin:.1em 0 .35em;letter-spacing:-.01em}
+.lead .standfirst{font-size:1.04rem;color:var(--ink-2);line-height:1.72;
+  max-width:62ch}
+.byline{font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;
+  color:var(--dim);margin-bottom:6px;display:flex;gap:10px;align-items:center;
+  flex-wrap:wrap}
+
+/* ── 報導欄位 ───────────────────────────────────── */
+.grid{display:grid;gap:28px}
+.grid.two{grid-template-columns:repeat(2,1fr)}
+.grid.three{grid-template-columns:repeat(3,1fr)}
+@media (max-width:760px){.grid.two,.grid.three{grid-template-columns:1fr}}
+
+article.story{border-top:1px solid var(--rule);padding-top:14px}
+article.story h3{font-family:var(--serif);font-size:1.18rem;line-height:1.32;
+  font-weight:700;margin:.2em 0 .4em}
+article.story.big h3{font-size:1.5rem}
+article.story p{font-size:.94rem;color:var(--ink-2)}
+article.story .meta{font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;
+  color:var(--dim);display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+
+/* 等級標記 —— 取代原本的 emoji,用報紙的旗標做法 */
+.flag{display:inline-block;font-size:.64rem;font-weight:800;letter-spacing:.12em;
+  text-transform:uppercase;padding:2px 7px;border:1px solid currentColor;
+  border-radius:2px;white-space:nowrap}
+.flag.l1,.flag.calm{color:var(--lv1)}
+.flag.l2,.flag.watch{color:var(--lv2)}
+.flag.l3,.flag.spike{color:var(--lv3)}
+.flag.l4,.flag.call{color:var(--lv4);background:var(--accent-soft)}
+
+/* ── 數據區塊 ───────────────────────────────────── */
+.figure{background:var(--paper);border:1px solid var(--rule);padding:14px 16px;
+  margin:16px 0}
+.figure .cap{font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;
+  color:var(--dim);margin-bottom:8px;font-weight:700}
+.stat-row{display:flex;flex-wrap:wrap;gap:8px 26px;align-items:flex-end}
+.stat{display:flex;flex-direction:column;gap:1px}
+.stat .k{font-size:.66rem;letter-spacing:.08em;text-transform:uppercase;color:var(--dim)}
+.stat .v{font-family:var(--mono);font-size:1.5rem;font-weight:700;line-height:1.1}
+.stat .v.sm{font-size:1.05rem}
+.delta{font-family:var(--mono);font-size:.78rem;font-weight:700}
+.delta.up{color:var(--up)} .delta.down{color:var(--down)} .delta.flat{color:var(--dim)}
+
+/* ── 表格 ───────────────────────────────────────── */
+.tablewrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:14px 0}
+table{border-collapse:collapse;width:100%;font-size:.86rem;min-width:460px}
+thead th{font-size:.64rem;letter-spacing:.12em;text-transform:uppercase;
+  color:var(--dim);font-weight:800;text-align:left;
+  border-bottom:2px solid var(--rule-strong);padding:6px 10px}
+td{padding:7px 10px;border-bottom:1px solid var(--rule);vertical-align:top}
+td.num{text-align:right;font-family:var(--mono);white-space:nowrap}
+tr.group td{background:var(--paper);font-weight:700;border-bottom:1px solid var(--rule-strong)}
+tr.hl td{background:var(--accent-soft)}
+
+/* ── 引文 / 觀點 ────────────────────────────────── */
+.pullquote{font-family:var(--serif);font-size:1.16rem;line-height:1.5;
+  border-left:3px solid var(--accent);padding:2px 0 2px 18px;margin:18px 0;
+  color:var(--ink)}
+.pullquote .attr{display:block;font-family:var(--sans);font-size:.74rem;
+  letter-spacing:.08em;text-transform:uppercase;color:var(--dim);margin-top:8px}
+
+/* ── 邊欄清單 ───────────────────────────────────── */
+.briefs{list-style:none;padding:0;margin:0}
+.briefs li{border-bottom:1px solid var(--rule);padding:9px 0;font-size:.9rem}
+.briefs li:last-child{border-bottom:0}
+.briefs .when{font-family:var(--mono);font-size:.72rem;color:var(--dim);margin-right:6px}
+.briefs .why{display:block;color:var(--dim);font-size:.82rem;margin-top:2px}
+
+.note{font-size:.76rem;color:var(--dim);line-height:1.6;margin-top:8px;
+  padding-left:10px;border-left:2px solid var(--rule)}
+.dim{color:var(--dim)}
+.nowrap{white-space:nowrap}
+
+footer{border-top:3px double var(--rule-strong);margin-top:52px;padding-top:16px;
+  font-size:.74rem;color:var(--dim);line-height:1.7}
+
+@media (max-width:560px){
+  body{padding:0 14px 40px;font-size:15px}
+  .masthead{padding-top:20px}
+  .stat .v{font-size:1.25rem}
+}
+</style></head><body><header class="masthead"><div class="kicker">轟はじめ · ReGLOSS · 台灣活動</div><h1>順天時報 hololive版</h1></header><div class="dateline"><span>發布 <b>2026年12月02日 11:02(台北)</b></span><span>直播預訂 <b>0 筆</b></span><span>応援広告 <b>12 則</b></span><span>本輪成本 <b>$0.1598</b></span></div><div class="section-head"><span>即時快訊</span><span class="sub">最近 48 小時 · 新到舊</span></div><ul class="briefs"><li><span class="flag spike">值得注意</span> <b>超重大告知有⁉️ 等凸待ち10人來才可以告知嗎⁉️💥</b> <a href="https://youtu.be/25WGykJ5XDw" target="_blank" rel="noopener">[源]</a><br>這是預告中的影片，播出時間為2026-12-03T11:00:00Z。<span class="why">12/03 01:07（台北） · holodex</span></li><li><span class="flag call">重大</span> <b>【ANNIVERSARY COUNTDOWN 2026】 你能相信我出道已經6年了嗎?? 【Kureiji Ollie】</b> <a href="https://youtu.be/2HQCvX7z-7c" target="_blank" rel="noopener">[源]</a><br>這是Kureiji Ollie出道6週年的預告直播。<span class="why">12/02 20:05（台北） · holodex</span></li><li><span class="flag call">重大</span> <b>【OLLIEPALOOZA - L2D Concert】 慶祝我的6週年!! 💕 #OLLIEPALOOZA26 【Kureiji Ollie】</b> <a href="https://youtu.be/M9yhoQhblEQ" target="_blank" rel="noopener">[源]</a><br>這是Kureiji Ollie 6週年L2D演唱會的預告。<span class="why">12/02 20:05（台北） · holodex</span></li><li><span class="flag spike">值得注意</span> <b>從マリフレ收到生日禮物太郎✨馬上來開封儀式吧~💗【白銀ノエル/ホロライブ】</b> <a href="https://youtu.be/4OQx5IjeDig" target="_blank" rel="noopener">[源]</a><br>這是白銀ノエル/ホロライブ的預告影片，將於2026-12-02播出開封從マリフレ收到的生日禮物。<span class="why">12/02 15:34（台北） · holodex</span></li><li><span class="flag call">重大</span> <b>Hakos Baelz 首場演唱會 REGALIA 今日登場</b> <a href="https://twitter.com/hololive_en?lang=en" target="_blank" rel="noopener">[源]</a><br>Hakos Baelz 1st Concert “REGALIA” 於 Kanadevia Hall 舉行，官方已公布日期與地點（已確認今日活動）<span class="why">12/02 04:14（台北） · search</span></li><li><span class="flag spike">值得注意</span> <b>C108  hololive 物販今日部分商品完售</b> <a href="https://twitter.com/hololive_event?lang=en" target="_blank" rel="noopener">[源]</a><br>C108 會場 hololive 攤位部分商品如卡牌擴充包與橡膠墊已售罄，剩餘商品持續免整理券銷售（時間待查證）<span class="why">12/02 04:14（台北） · search</span></li><li><span class="flag spike">值得注意</span> <b>夢幻 covered by 虎金妃笑虎&amp;鷹嶺ルイ【3D LIVE/ホロライブ】</b> <a href="https://youtu.be/Daf-qlAcyhU" target="_blank" rel="noopener">[源]</a><br>這是預告的直播，將於2026年12月2日播出。<span class="why">12/02 00:59（台北） · holodex</span></li><li><span class="flag spike">值得注意</span> <b>ReGLOSS 新曲 Gratitune 今日發行</b> （來源待查證）<br>ReGLOSS 新曲「Gratitune」本日發行，並釋出 4 人舞蹈影片（時間待查證）（來源無效或缺少，來源與時間待查證）<span class="why">12/01 19:12（台北） · search</span></li><li><span class="flag watch">一般</span> <b>博衣こより 12 月首場朝こよ直播進行中</b> （來源待查證）<br>博衣こより進行「今日から12月！な火曜日の朝も！朝こよ～！」直播，已播出中（來源無效或缺少，來源與時間待查證）<span class="why">12/01 19:12（台北） · search</span></li><li><span class="flag watch">一般</span> <b>綺々羅々ヴィヴィ 聖誕ガチャ與 Cuphead 直播</b> （來源待查證）<br>綺々羅々ヴィヴィ 進行聖誕ガチャ與 Cuphead 遊戲直播，已播出或進行中（來源無效或缺少，來源與時間待查證）<span class="why">12/01 19:12（台北） · search</span></li><li><span class="flag spike">值得注意</span> <b>【#Reverberate】リオナ的新曲✨一起試著決定🫶😎 #響咲リオナ #白銀ノエル</b> <a href="https://youtu.be/JwWCj47ueW4" target="_blank" rel="noopener">[源]</a><br>這是已播出的影片，內容為響咲リオナ與白銀ノエル一起為新曲試著決定。<span class="why">12/01 17:57（台北） · holodex</span></li><li><span class="flag spike">值得注意</span> <b>【3D晚酌】喫茶BARにこらでん特別營業！新菜單候選『イーガンズ』的威士忌以ハイボール徹底品鑑！【儒烏風亭らでん / 虎金妃笑虎】</b> <a href="https://youtu.be/r1i3xj5Owkg" target="_blank" rel="noopener">[源]</a><br>這是2026年12月2日預告播出的影片。<span class="why">12/01 16:26（台北） · holodex</span></li><li><span class="flag watch">一般</span> <b>「Fumo Collection × hololive」推出以 Koseki Bijou 和 Mori Calliope 為特色的遊戲周邊系列</b> <a href="https://hololive.hololivepro.com/en/news/20261201-01-250/" target="_blank" rel="noopener">[源]</a><br>預告「Fumo Collection × hololive」以 Koseki Bijou 和 Mori Calliope 為特色的遊戲周邊系列。<span class="why">12/01 09:25（台北） · official_rss</span></li><li><span class="flag spike">值得注意</span> <b>【3D】holoX大家第一次的卡拉OK直播！#SSholoX 【ラプラス・ダークネス/ホロライブ】</b> <a href="https://youtu.be/dXiIcu8V9GQ" target="_blank" rel="noopener">[源]</a><br>這是預告中的【3D】holoX大家第一次的卡拉OK直播，由ラプラス・ダークネス/ホロライブ主辦。<span class="why">12/01 01:53（台北） · holodex</span></li></ul><div class="section-head"><span>今日頭條</span><span class="sub">過去 24 小時的全局大事</span></div><ul class="briefs"><li><span class="flag call">重大</span> <b>Hakos Baelz 1st Concert會後直播開播</b> <a href="https://youtu.be/Pazcy60tpAI" target="_blank" rel="noopener">[源]</a><br>Hakos Baelz 1st Concert &quot;REGALIA&quot; 的AFTER LIVE TALK預告直播於2026-12-02 03:00 UTC開始。<span class="why">Baelz首場個人演唱會相關直播，對全球尤其是EN粉絲影響重大。</span></li><li><span class="flag spike">值得注意</span> <b>ReGLOSS儒烏風亭らでん台灣活動合作</b> <a href="https://cover-corp.com/en/news" target="_blank" rel="noopener">[源]</a><br>ReGLOSS成員儒烏風亭らでん參與台灣2026 GOOD OLD LIVING FESTIVAL LIFE “Zuoying in the Light”合作（時間待查證）。（時間待查證）<span class="why">ReGLOSS成員與台灣大型活動合作，對台灣粉絲意義重大。</span></li><li><span class="flag spike">值得注意</span> <b>hololive四季之旅展覽12月抵達台北</b> <a href="https://hololive.hololivepro.com/en" target="_blank" rel="noopener">[源]</a><br>NoonX x hololive production’s Four Seasons Journey “Travel Diary Exhibition”將於12月在台北登場。<span class="why">hololive官方展覽來台，對台灣粉絲值得注意。</span></li><li><span class="flag spike">值得注意</span> <b>鷹嶺ルイ與虎金妃笑虎3D LIVE翻唱夢幻</b> <a href="https://youtu.be/Daf-qlAcyhU" target="_blank" rel="noopener">[源]</a><br>鷹嶺ルイ與虎金妃笑虎合作3D LIVE翻唱「夢幻」，預告2026-12-02 09:00 UTC開始。<span class="why">holoX與ReGLOSS相關成員合作直播，對粉絲值得注意。</span></li><li><span class="flag spike">值得注意</span> <b>儒烏風亭らでん3D晩酌BAR特別營業</b> <a href="https://youtu.be/r1i3xj5Owkg" target="_blank" rel="noopener">[源]</a><br>儒烏風亭らでん與虎金妃笑虎3D晩酌BAR直播，預告2026-12-02 12:00 UTC開始。<span class="why">ReGLOSS成員3D直播，對ReGLOSS粉絲值得注意。</span></li><li><span class="flag spike">值得注意</span> <b>hololive確認共同直播TGA 2026</b> <a href="https://happygamer.com/hololive-tga-2026-co-stream-december-10-184928/" target="_blank" rel="noopener">[源]</a><br>Hololive Production將於2026年12月10日作為官方共同直播者參與The Game Awards，8名成員直播。<span class="why">hololive參與全球遊戲大獎共同直播，全球影響力。</span></li></ul><div class="note">本日聚焦Baelz演唱會後續直播、ReGLOSS台灣合作及多場ReGLOSS/holoX預告直播。</div><div class="lead"><div class="byline"><span class="flag calm">無新消息</span><span>轟はじめ</span></div><h2>本日無新消息</h2><div class="figure"><div class="cap">直播預訂</div><p style="margin:0">目前沒有待機枠。</p><div class="note">這是正常的 —— 待機枠通常開台前數小時到數天才建立,不是系統抓不到。</div></div><p>轟はじめ本人過去24小時無新直播或個人活動更新。ReGLOSS相關成員有台灣活動合作預告及多場3D直播預告，但未直接涉及轟はじめ。hololive四季之旅展覽12月抵達台北，對台灣粉絲值得注意。</p><ul class="briefs"><li><span class="flag l4">傳聞</span> ReGLOSS成員儒烏風亭らでん參與台灣2026 GOOD OLD LIVING FESTIVAL LIFE “Zuoying in the Light”合作 <span class="dim">[台灣]</span> <a href="https://cover-corp.com/en/news" target="_blank" rel="noopener">▸</a><span class="why">待查證</span></li><li><span class="flag l3">預告</span> NoonX x hololive production’s Four Seasons Journey “Travel Diary Exhibition”將於12月在台北登場 <span class="dim">[台灣]</span> <a href="https://hololive.hololivepro.com/en" target="_blank" rel="noopener">▸</a><span class="why">2026-12</span></li></ul><div class="pullquote">ReGLOSS成員らでん台灣活動合作及hololive展覽來台，中文圈消息值得關注。<span class="attr">🇹🇼 台灣</span></div><div class="section-head"><span>最近播過的</span></div><ul class="briefs"><li><span class="when">2026-11-30</span><a href="https://youtu.be/jHWhAXMydxE" target="_blank" rel="noopener">枠立てなおし【 #ホロ年末CUP2026 】マリカ思い出すぞおお【轟はじめ】</a></li><li><span class="when">2026-11-30</span><a href="https://youtu.be/LelHEcRfR44" target="_blank" rel="noopener">【 #ホロ年末CUP2026 】マリカ思い出すぞおお【轟はじめ】</a></li><li><span class="when">2026-11-27</span><a href="https://youtu.be/OVfO4RyJq5E" target="_blank" rel="noopener">あのねっそれでねっ!!【轟はじめ】#トイレイキタイ #shorts</a></li><li><span class="when">2026-11-26</span><a href="https://youtu.be/cBP6Gcdnccg" target="_blank" rel="noopener">【R.E.P.O. 】アプデしたらしい!たのしみっ【轟はじめ/ReGLOSS】</a></li><li><span class="when">2026-11-25</span><a href="https://youtu.be/EAuNn4QD60Y" target="_blank" rel="noopener">【#ホロじゃん】本日リリース!麻雀覚えてるかなぁぁ一緒に学ぼ!【轟はじめ/ReGLOSS】</a></li></ul></div><div class="section-head"><span>其他主題</span></div><div class="grid two"><article class="story"><div class="meta"><span class="flag spike">值得注意</span><span>hololive 台灣活動</span></div><h3>hololive四季旅行日記展12月台北登場 らでん台灣活動合作曝光</h3><p>今日頭條提及hololive四季之旅展覽將於12月抵達台北，新光三越南西店登場，包含儒烏風亭らでん等成員。ReGLOSS成員らでん參與台灣GOOD OLD LIVING FESTIVAL LIFE合作活動，時間待查證。展覽期間12月17日至2027年2月14日，並有熊瑪琳來台見粉絲活動規劃。</p><ul class="briefs"><li><span class="flag l3">預告</span> hololive production Travel Diary 旅行日記展於新光三越台北南西店登場 <span class="dim">[台灣]</span> <a href="https://news.para-daily.com/2026/11/25/hololive-travel-diary-2026/" target="_blank" rel="noopener">▸</a><span class="why">2026-12-17至2027-02-14</span></li><li><span class="flag l4">傳聞</span> ReGLOSS儒烏風亭らでん參與台灣2026 GOOD OLD LIVING FESTIVAL LIFE “Zuoying in the Light”合作 <span class="dim">[台灣]</span> <a href="https://cover-corp.com/en/news" target="_blank" rel="noopener">▸</a><span class="why">待查證</span></li><li><span class="flag l3">預告</span> 寶鐘瑪琳吉祥物熊瑪琳來台與粉絲見面拍照活動 <span class="dim">[台灣]</span> <a href="https://news.para-daily.com/2026/11/25/hololive-travel-diary-2026/" target="_blank" rel="noopener">▸</a><span class="why">展覽期間</span></li></ul><div class="pullquote">四季旅行日記展12月17日起在新光三越台北南西店9F舉辦，らでん參與成員之一，另有熊瑪琳來台見面活動；hololive Meet 2026台北場預定2027年2月27日。<span class="attr">🇹🇼 台灣</span></div></article><article class="story"><div class="meta"><span class="flag spike">值得注意</span><span>全球活動</span></div><h3>Hakos Baelz演唱會後直播開播 台灣秀泰影城同步觀看</h3><p>Hakos Baelz首場個人演唱會「REGALIA」於12月1日舉行，今日凌晨3點起播出AFTER LIVE TALK。台灣秀泰影城曾提供12月1日零時差直播觀看服務。ReGLOSS成員儒烏風亭らでん台灣活動合作與hololive四季之旅展覽12月抵台消息持續受關注。</p><ul class="briefs"><li><span class="flag l2">進行中</span> Hakos Baelz 1st Concert &quot;REGALIA&quot; AFTER LIVE TALK直播 <span class="dim">[全球]</span> <a href="https://youtu.be/Pazcy60tpAI" target="_blank" rel="noopener">▸</a><span class="why">2026-12-02 03:00 UTC</span></li><li><span class="flag l1">已發生</span> Hakos Baelz 1st Concert &quot;REGALIA&quot; 台灣秀泰影城直播觀看 <span class="dim">[台灣]</span> <a href="https://www.showtimes.com.tw/programs/13179/" target="_blank" rel="noopener">▸</a><span class="why">2026-12-01</span></li><li><span class="flag l3">預告</span> hololive四季之旅展覽抵達台北 <span class="dim">[台灣]</span> <a href="https://hololive.hololivepro.com/en" target="_blank" rel="noopener">▸</a><span class="why">2026-12</span></li><li><span class="flag l4">傳聞</span> ReGLOSS儒烏風亭らでん台灣活動合作 <span class="dim">[台灣]</span> <a href="https://cover-corp.com/en/news" target="_blank" rel="noopener">▸</a><span class="why">待查證</span></li></ul><div class="pullquote">台灣秀泰影城提供Baelz演唱會直播觀看；hololive四季之旅展覽12月抵台；ReGLOSS成員台灣活動合作傳聞待確認。<span class="attr">🇹🇼 台灣</span></div><ul class="briefs"><li><span class="flag l1">官方</span> <a href="https://x.com/hakosbaelz/status/2126692608172753188" target="_blank" rel="noopener">@hakosbaelz</a><span class="why">REGALIA演唱會相關宣傳與門票資訊</span></li><li><span class="flag l1">官方</span> <a href="https://x.com/hololive_En/status/2127699124502122550" target="_blank" rel="noopener">@hololive_En</a><span class="why">演唱會開場歌曲HEADSHOT實況分享</span></li></ul></article><article class="story"><div class="meta"><span class="flag spike">值得注意</span><span>ReGLOSS / DEV_IS</span></div><h3>ReGLOSSらでん台灣活動合作待查 多場3D直播預告</h3><p>今日頭條提及ReGLOSS成員儒烏風亭らでん參與台灣GOOD OLD LIVING FESTIVAL合作，時間待查證。hololive四季之旅展覽12月抵達台北。らでん與虎金妃笑虎合作3D晩酌BAR及翻唱直播預告今日登場。Holodex顯示多場ReGLOSS成員個人直播排程。</p><ul class="briefs"><li><span class="flag l4">傳聞</span> ReGLOSS成員儒烏風亭らでん參與台灣2026 GOOD OLD LIVING FESTIVAL LIFE “Zuoying in the Light”合作 <span class="dim">[台灣]</span> <a href="https://cover-corp.com/en/news" target="_blank" rel="noopener">▸</a><span class="why">待查證</span></li><li><span class="flag l3">預告</span> NoonX x hololive production’s Four Seasons Journey “Travel Diary Exhibition”台北登場 <span class="dim">[台灣]</span> <a href="https://hololive.hololivepro.com/en" target="_blank" rel="noopener">▸</a><span class="why">2026-12</span></li><li><span class="flag l3">預告</span> 鷹嶺ルイ與虎金妃笑虎合作3D LIVE翻唱「夢幻」 <span class="dim">[日本]</span> <a href="https://youtu.be/Daf-qlAcyhU" target="_blank" rel="noopener">▸</a><span class="why">2026-12-02T09:00:00Z</span></li><li><span class="flag l3">預告</span> 儒烏風亭らでん與虎金妃笑虎3D晩酌BAR直播 <span class="dim">[日本]</span> <a href="https://youtu.be/r1i3xj5Owkg" target="_blank" rel="noopener">▸</a><span class="why">2026-12-02T12:00:00Z</span></li><li><span class="flag l3">預告</span> 一条莉々華限界飯直播 <span class="dim">[日本]</span><span class="why">2026-12-02T03:30:00Z</span></li><li><span class="flag l3">預告</span> 音乃瀬奏ホロじゃん麻雀對戰及スパチャ読み直播 <span class="dim">[日本]</span><span class="why">2026-12-02T10:00:00Z / 11:30:00Z</span></li></ul><div class="pullquote">ReGLOSS成員らでん台灣活動合作待查證；hololive四季之旅展覽12月台北登場。<span class="attr">🇹🇼 台灣</span></div></article></div><div class="section-head"><span>無新消息</span></div><ul class="briefs"><li><span class="flag calm">無新消息</span> <b>応援広告</b><span class="why">本日無新消息</span></li></ul><div class="section-head"><span>ReGLOSS 全員排程</span></div><div class="tablewrap"><table style="min-width:480px"><thead><tr><th>狀態</th><th>台北時間</th><th>內容</th></tr></thead><tbody><tr><td class="nowrap"><span class="flag l2">預訂</span> </td><td class="nowrap"><b>12/02 11:30</b></td><td><a href="https://youtu.be/k-YDNfLXAoU" target="_blank" rel="noopener">(この妖精 うるさいなぁ⋯)【#一条莉々華の限界飯】</a></td></tr><tr><td class="nowrap"><span class="flag l2">預訂</span> </td><td class="nowrap"><b>12/02 18:00</b></td><td><a href="https://youtu.be/GE5592U9ETY" target="_blank" rel="noopener">【 #ホロじゃん 】麻雀だ!!!奏と対戦してくれるおまえら大募集中!!【音乃瀬奏】#ReGLOSS</a></td></tr><tr><td class="nowrap"><span class="flag l2">預訂</span> </td><td class="nowrap"><b>12/02 19:30</b></td><td><a href="https://youtu.be/INfLr8ACW_A" target="_blank" rel="noopener">【 メン限 】リハーサル終わり枠のスパチャ読み!おまえらいっぱいありがとうー!!✨【音乃瀬奏】#ReGLOSS</a></td></tr><tr><td class="nowrap"><span class="flag l2">預訂</span> </td><td class="nowrap"><b>12/02 20:00</b></td><td><a href="https://youtu.be/r1i3xj5Owkg" target="_blank" rel="noopener">【3D晩酌】喫茶BARにこらでん特別営業!新メニュー候補『イーガンズ』のウイスキーをハイボールで徹底テイスティング!【儒烏風亭らでん / 虎金妃笑虎】</a></td></tr></tbody></table></div><div class="section-head"><span>全部応援広告(節錄)</span><span class="sub">12 則</span></div><div class="tablewrap"><table style="min-width:640px"><thead><tr><th>タレント</th><th>広告名</th><th>場所</th><th>主催者</th><th>期間</th></tr></thead><tbody><tr><td class="nowrap"><b>こぼ・かなえる</b></td><td>Kobo Kanaeru Birthday Advertisement 2026</td><td class="nowrap">Gangnam Station</td><td class="dim nowrap">kobo2024HBD</td><td class="dim nowrap">2026年12月1日～2026年12月31日</td></tr><tr><td class="nowrap"><b>風真いろは</b></td><td>風真いろは5周年記念</td><td class="nowrap">クロス新宿ビジョン</td><td class="dim nowrap">かざま隊記念企画</td><td class="dim nowrap">2026年11月30日～2026年12月6日</td></tr><tr><td class="nowrap"><b>湊あくあ</b></td><td>湊あくあ誕生日記念 応援広告</td><td class="nowrap">東京メトロ 秋葉原駅</td><td class="dim nowrap">えるなう</td><td class="dim nowrap">2026年11月30日～2026年12月6日</td></tr><tr><td class="nowrap"><b>湊あくあ</b></td><td>湊あくあ生誕祭2026</td><td class="nowrap">東京メトロ 秋葉原駅</td><td class="dim nowrap">最後の推し活を</td><td class="dim nowrap">2026年11月30日～2026年12月6日</td></tr><tr><td class="nowrap"><b>ハコス・ベールズ</b></td><td>Hakos Baelz 1st Concert&quot;REGALIA&quot;開催応援広告</td><td class="nowrap">都営三田線 水道橋駅</td><td class="dim nowrap">Royal×ⱯIꓶⱯꓨƎꓤ×Rally</td><td class="dim nowrap">2026年11月27日～2026年12月3日</td></tr><tr><td class="nowrap"><b>ハコス・ベールズ</b></td><td>Hakos Baelz Sololive AD 2026</td><td class="nowrap">都営三田線 水道橋駅</td><td class="dim nowrap">やよい軒</td><td class="dim nowrap">2026年11月27日～2026年12月3日</td></tr><tr><td class="nowrap"><b>ラプラス・ダークネス</b></td><td>ラプラス・ダークネス活動5周年記念</td><td class="nowrap">地下鉄名古屋駅</td><td class="dim nowrap">ななみん</td><td class="dim nowrap">2026年11月25日～2026年12月2日</td></tr><tr><td class="nowrap"><b>博衣こより</b></td><td>博衣こより5周年記念応援広告</td><td class="nowrap">2026年11月24日 ~ 2026年11月30日 : 近鉄 大阪難波駅 2026年11月27日 ~ 2026年12月3日 : 東京メトロ 秋葉原駅</td><td class="dim nowrap">こんこよ研究所 企画部</td><td class="dim nowrap">2026年11月24日～2026年12月3日</td></tr><tr><td class="nowrap"><b>AZKi</b></td><td>AZKi8周年応援広告企画</td><td class="nowrap">寒霞渓ロープウェイ こううん駅(香川県) / 湖屋カリー(鳥取県) / 道南いさりび鉄道 木古内駅(北海道) 阿武隈急行 車内(福島県・宮城県) / えちごトキめき鉄道 車内(新潟県・富山県) 伊豆箱根鉄道 三島駅(静岡県) / 平成筑豊鉄道 車内(福岡県)</td><td class="dim nowrap">旅するAZKi応援広告</td><td class="dim nowrap">2026年11月10日～2026年12月12日</td></tr><tr><td class="nowrap"><b>響咲リオナ / 虎金妃笑虎 / 水宮枢 / 輪堂千速 / 綺々羅々ヴィヴィ</b></td><td>FLOWGLOW 2周年記念応援広告</td><td class="nowrap">良才駅</td><td class="dim nowrap">みかん</td><td class="dim nowrap">2026年11月9日～2026年12月8日</td></tr><tr><td class="nowrap"><b>セシリア・イマーグリーン</b></td><td>Cecilia Immergreen Birthday Advertisement 2026</td><td class="nowrap">江南区庁駅</td><td class="dim nowrap">Elenchus / エレンコス</td><td class="dim nowrap">2026年11月6日～2026年12月6日</td></tr><tr><td class="nowrap"><b>AZKi / ラプラス・ダークネス / 鷹嶺ルイ / 博衣こより / 風真いろは / 沙花叉クロヱ</b></td><td>AZKi8周年 / 秘密結社holoX5周年応援広告 (東彩会広報部)</td><td class="nowrap">京王グループ西東京バス恩方営業所 路線バス車両内</td><td class="dim nowrap">東快紫苑</td><td class="dim nowrap">2026年11月1日～2026年12月6日</td></tr></tbody></table></div><footer>由 holo-bot 自動產生 · Holodex(直播排程)· hololivepro.com 応援広告 · Grok(Venice API,含 X 搜尋)<br>Holodex 沒有排程推送的 WebSocket(那支 socket.io 是 TLdex 字幕中繼),所以採輪詢。待機枠通常提前數小時到數天開,不影響時效。</footer></body></html>
